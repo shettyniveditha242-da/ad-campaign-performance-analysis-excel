@@ -1,6 +1,6 @@
 # Marketing Campaign Performance — Excel Analysis
 
-An Excel analysis of 20 digital advertising campaigns (Jan–May 2024) across 4 channels, 4 regions, and 5 months — evaluating which campaigns and channels actually pay off. Built to demonstrate core spreadsheet analytics: data cleaning, VLOOKUP, formulas, PivotTables, and a dashboard.
+An Excel analysis of 20 digital advertising campaigns (Jan–May 2024) across 4 channels, 4 regions, and 5 months, evaluating which campaigns and channels actually pay off. Built to demonstrate core spreadsheet analytics: data cleaning, VLOOKUP, formulas, PivotTables, and a dashboard.
 
 ## What's in the workbook
 
